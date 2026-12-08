@@ -1,5 +1,4 @@
 # Student-Result-Management
-# Student Result Management System 🎓
 
 A simple Student Result Management System developed using **HTML, CSS, and JavaScript**.
 
